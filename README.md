@@ -30,7 +30,7 @@ I built this site to learn Angular and to practise UI design in Figma. It's an o
 - [x] Create a custom favicon
 - [x] Add a private home page
 - [x] Use my own domain
-- [ ] Add meta description
+- [x] Add meta description
 - [ ] Add tags
 - [ ] Add on hover animations
 - [ ] Add a footer
